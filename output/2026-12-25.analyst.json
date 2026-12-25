@@ -1,0 +1,172 @@
+[
+  {
+    "headline": "How UK disposable income trends shape political prospects",
+    "summary": "BBC Politics correspondent Chris Mason examines a chart from the Institute for Fiscal Studies showing disposable income trends over the past seven decades and what those patterns suggest about the political landscape ahead.",
+    "bias_label": "BBC",
+    "headline_only": true,
+    "sources": [
+      "BBC Politics"
+    ],
+    "links": [
+      "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss"
+    ],
+    "category": "UK Politics",
+    "priority": 10
+  },
+  {
+    "headline": "Trump to sign legislation restricting China's access to advanced AI chips; Beijing vows retaliation",
+    "summary": "Trump plans to sign a bill curbing China's access to advanced US computing chips, sources indicate. The move targets technology crucial for artificial intelligence development. Beijing has signalled it will retaliate in response to the restrictions.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Reuters World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 10
+  },
+  {
+    "headline": "UK introduces airspace restrictions at over 150 defence sites amid drone incidents",
+    "summary": "The UK government has implemented airspace restrictions at more than 150 military defence sites following a series of high-profile incidents at military bases in recent months.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "BBC Politics"
+    ],
+    "links": [
+      "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
+    ],
+    "category": "UK Politics",
+    "priority": 10
+  },
+  {
+    "headline": "Dutch court bans Meta smart glasses sales over privacy violations",
+    "summary": "A Dutch court has ordered Meta to halt sales of its smart glasses in the Netherlands, citing privacy concerns. Reuters and AP both report on the court's decision; sources indicate Meta's glasses raised significant data protection issues under Dutch law.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Reuters World",
+      "Associated Press World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5",
+      "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV001eHRSQkxHeVVfMWZpTXRVZGdybnRWS01MeXdSYzJhWTdrLW9qOFZ5YjVURUFsVU9jYzkxR0NETUxndTFONjdzRGJmTFdQQjEtNXEyelNrMU5kbDFEQ3dERWFzMndNQldJYnQ3OXpUMDFXMW9OSFFQS19pRkFFazZqSFBWV3RENnlxeWRXZGQ2UQ?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 10
+  },
+  {
+    "headline": "Taiwan condemns Chinese maritime drills, calls on ships to disregard Beijing orders",
+    "summary": "Taiwan has condemned military exercises conducted by China in surrounding waters and urged Taiwanese vessels to ignore any operational directives issued by Beijing in connection with the drills.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Reuters World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUF93cjFqNkFXN1JKODRTYkg2QUgyWkNqR0dFMFY4NjYtNGp1S212SkVHYVBsSFlOS0tsLWxsazYzbzVnazF1VVdoWFV0WE5iSkdPeFRBTlZianYtdk51UHZWUkZxdkZzR0puQ29RSWVmYnEtTHV4SEEzSHZfSWtVblhhcGpXRVlDVjdHZ1o5Mlk5SkwxUWEycFJFbw?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 10
+  },
+  {
+    "headline": "US military to assist with immigration enforcement using planes and National Guard",
+    "summary": "According to internal Pentagon memos, the US military will provide support to immigration enforcement operations using military aircraft and National Guard troops, marking a significant expansion of military involvement in domestic immigration policy.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Associated Press World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVUpWaGtnaWVrNHd3WHhKX0FCVVhOLVBIR01FZk9iWnFaMVRsSFgtemtTclF1bktTcnBDbEt1bG9BTzRhbGxuWTJhN1BFUmFpMUwzM0JlSXBWLWpsLWlhOE9VNHBpNC1WVERTSVRpYjhmcVVNQWM3WUEzdHBXWWtob2xRVFRVQzR6cjEtLTVQVGlqcENLcFRMS09UTktadS1UaTEwbVBn?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 9
+  },
+  {
+    "headline": "Trump commits to signing bill restricting China's advanced semiconductor access",
+    "summary": "President Trump said he will sign legislation curbing China's access to advanced US computing chips. The move is aimed at limiting China's ability to acquire technologies critical for artificial intelligence development.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Associated Press World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMingFBVV95cUxPek9vODFCTnNNb2FWZndmMFdiVGVpUm53R084UmxVenREaXNLZlQ3TDF4ODlIOVVhck5UNU95c2dRWUdNcmNNYTZLclU2aGxKSEtCVmhwczJoSDVjUENpekRwLXY3SWtRenRmbUcxSVpOWDRoSnFhQjJiYTFzVEFhdlY3ZnkzVzNnUVpXMUxKdWxOUnVyRUtTVnhQVHVIZw?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 9
+  },
+  {
+    "headline": "Pentagon lacks affordable counter-drone systems as swarming drone attacks proliferate",
+    "summary": "Benjamin Jensen argues in War on the Rocks that modern adversaries\u2014including Iran, Russia, China, and North Korea\u2014can deploy coordinated swarms of one-way attack drones, often mixed with cruise and ballistic missiles, to overwhelm US defences. The US military currently relies on expensive systems like a $12 million THAAD interceptor to counter low-cost drones, creating an unsustainable cost mismatch. Jensen contends that forward US bases struggle to defend against salvos combining decoy drones, electronic warfare, and space-based intelligence support. Despite Pentagon efforts including Joint Interagency Task Force 401 and Project Agincourt, the military lacks scalable, affordable counter-drone systems needed to support mobile defence in modern conflict. Jensen calls for \"fungible\" counter-drone systems\u2014platforms capable of multiple missions and launch from different domains\u2014that would allow commanders more flexibility and reduce the marginal cost of reallocation.",
+    "bias_label": "Expert commentary from defence think tank",
+    "headline_only": false,
+    "sources": [
+      "War on the Rocks"
+    ],
+    "links": [
+      "https://warontherocks.com/cogs-of-war/all-i-want-for-christmas-is-fungible-counter-drone-systems/"
+    ],
+    "category": "Global Politics",
+    "priority": 9
+  },
+  {
+    "headline": "Richard Dawkins on AI consciousness: Can modern machines meet the Turing Test?",
+    "summary": "Richard Dawkins explores whether artificial intelligence like Claude can be considered conscious by revisiting Alan Turing's 1950 'Imitation Game' thought experiment. Turing proposed that if a machine could convince someone it was human through rigorous interrogation, it merited consideration as conscious. Dawkins updates this framework for modern AI, suggesting the more prolonged and searching the interrogation, the stronger the case for consciousness. The piece raises the fundamental question of what consciousness actually requires now that machines can produce jokes and poetry.",
+    "bias_label": "",
+    "headline_only": false,
+    "sources": [
+      "UnHerd"
+    ],
+    "links": [
+      "https://unherd.com/2026/12/when-dawkins-met-claude/?edition=us"
+    ],
+    "category": "UK Politics",
+    "priority": 7
+  },
+  {
+    "headline": "Democratic candidate Khanna proposes Medicare for All and wealth taxes",
+    "summary": "According to Reuters sources, White House hopeful Ro Khanna plans to propose Medicare for All and increased taxes on the wealthy as part of his policy platform. The exclusive report details Khanna's intention to push for universal healthcare and a more progressive tax structure, positioning himself within the Democratic primary debate.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Reuters World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMivwFBVV95cUxNckpVYjJLWnAxZWdDQktXcTNjMlZqc3c3eGVNamphaEtYOFRxODk4MmRRbS0wckFxNXQ1bDdlLTlucW1zNEdwM0dueHlfZjBfZFEyak9lSnlrZDJmOGV5R25zM28tQS1sYVFCM1BFRDFzLXpzVTFGQVpmeVRNN0lldHJkOXotS2xNR2IwWE5FTDlRTUFiLXpCYkRaMVhxZjNSZklDeW91UkhHUFlCVXVTSkFVd0VEWThPRDhLbnNHOA?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 10
+  },
+  {
+    "headline": "Turkey begins transfer of Russian S-400 air defence systems to Indonesia",
+    "summary": "Turkey is set to transfer Russian S-400 air defence systems to Indonesia imminently, according to Reuters sources. The S-400 is an advanced Russian surface-to-air missile system designed to detect and intercept aircraft and missiles at long range. The transfer raises questions about the spread of Russian military technology and the shifting defence partnerships in Southeast Asia.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Reuters World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmp2WUlYcVlsXzRMNGtZV2c4M1NHS2NPdnZvN0IzYTVRdlRoRzRzQUlRd2lKdno2RnBiOTBzcnQ2SFpfSXp4WjVQcVdTSUVHMHhDSU1JcTVMeVBMUmpWWEhBVV9yNVd5VjdneWRSQ005YXgtTGc1TktPbGtLX3p5QzJTWHk4MzM5VkFuS0ZqOW1sX21zZHVFZWFxTC1KUnUxMFNLaW9YMG9DMk1OcVB3SjdkcmdfdHRraGFOU1pZQ2stcnhB?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 10
+  },
+  {
+    "headline": "Japan agrees record $10 billion US troop hosting payment",
+    "summary": "Japan has agreed to its largest-ever financial contribution toward hosting U.S. military forces, committing $10 billion. This record payment reflects Japan's strategic commitment to maintaining the U.S. military presence on its territory, particularly significant given regional security concerns in East Asia.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Reuters World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFFvcXM4Y1ZrZC1Cc3hENkF2bktLNjl6amN3bTBZNktZODRUS2tkZjN1UVdGM3BCVDBRNGVkZDctcFNCUTZHX2o0Z0l1dENXTkZGa3M4bEhTMmttMUF6LTJtT1NadVhCMzE1RTBNS2g3WDJDOUNGSUxJN2pnRXZudFlpSW5ZbjNjQTUzQWNfcF9yWXdabzJ3dA?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 10
+  }
+]
