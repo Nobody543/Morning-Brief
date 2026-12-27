@@ -1,0 +1,58 @@
+[
+  {
+    "headline": "Constitutional expert criticises Burnham and Welsh Secretary's devolution arguments as 'dishonest'",
+    "summary": "A constitutional expert has accused Prime Minister Burnham and the Welsh Secretary of being dishonest in their arguments against increased devolution, calling their position insulting to the people of Wales. The criticism suggests disagreement over how much power should be devolved from Westminster to Welsh authorities.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "BBC Politics"
+    ],
+    "links": [
+      "https://www.bbc.co.uk/news/articles/c6799neqzpylo?at_medium=RSS&at_campaign=rss"
+    ],
+    "category": "UK Politics",
+    "priority": 10
+  },
+  {
+    "headline": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting flights",
+    "summary": "Hezbollah has conducted its longest sit-in to date outside Beirut airport, forcing flight cancellations. The protest reflects ongoing tensions and political instability in Lebanon, with the militant organization using airport disruption as a pressure tactic.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Reuters World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 10
+  },
+  {
+    "headline": "Pro-Netanyahu protesters clash with Israeli police, start fires",
+    "summary": "Supporters of Israeli Prime Minister Netanyahu have clashed with police, with some protesters setting fires. The incident reflects deep domestic tensions within Israel over political governance and Netanyahu's policies.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Reuters World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 10
+  },
+  {
+    "headline": "Iraq places security forces on highest alert following militia threat",
+    "summary": "Iraqi security forces have been placed on the highest alert level following threats from militia groups. The escalated posture signals heightened tensions within Iraq and reflects ongoing challenges the government faces in managing armed non-state actors.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Reuters World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 10
+  }
+]
