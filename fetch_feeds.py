@@ -14,6 +14,7 @@ import hashlib
 import sys
 import time
 from datetime import datetime, timedelta, timezone
+from urllib.parse import urlparse
 
 import feedparser
 import requests
@@ -29,6 +30,11 @@ USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/124.0 Safari/537.36 MorningBrief/0.1"
 )
+# The Guardian does the opposite: since some point between 18 Nov and 23 Dec
+# 2026 it 403s the browser-like UA above but serves an honestly named reader.
+# Losing it silently removed the brief's largest UK Politics source.
+PLAIN_USER_AGENT = "MorningBrief/0.1 (personal RSS reader)"
+PLAIN_UA_HOSTS = {"www.theguardian.com"}
 REQUEST_TIMEOUT = 15
 
 
@@ -79,8 +85,11 @@ def fetch_feed(url):
     """Returns a feedparser result, raising on HTTP-level failures.
     feedparser itself never raises on malformed XML, it just reports it
     on the result's `bozo` flag, which callers should check."""
+    plain = urlparse(url).hostname in PLAIN_UA_HOSTS
     response = requests.get(
-        url, headers={"User-Agent": USER_AGENT}, timeout=REQUEST_TIMEOUT
+        url,
+        headers={"User-Agent": PLAIN_USER_AGENT if plain else USER_AGENT},
+        timeout=REQUEST_TIMEOUT,
     )
     response.raise_for_status()
     return feedparser.parse(response.content)
