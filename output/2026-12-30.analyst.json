@@ -1,0 +1,246 @@
+[
+  {
+    "headline": "UK Says It Cannot Support Trump's Military Strikes on Cuba",
+    "summary": "Prime Minister Andy Burnham said the UK government \"can't support\" US military strikes on Cuba, stating it has seen no evidence to justify President Trump's actions. Burnham's statement came more than 24 hours after Washington launched missile attacks on Havana and reflected UK efforts to urge de-escalation of the growing crisis. International lawyers widely characterized the strikes as unlawful aggression, yet the response from US allies remained divided and evasive. While the EU eventually issued a joint statement after more than 20 hours, most member states had already pronounced individually on the matter, revealing a pattern of allies appearing fearful of alienating a superpower despite the evident legal and diplomatic implications.",
+    "bias_label": "centre-left outlets; Guardian critical of allied response as credibility failure",
+    "headline_only": false,
+    "sources": [
+      "BBC Politics",
+      "The Guardian Politics",
+      "The Guardian Politics"
+    ],
+    "links": [
+      "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+      "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+      "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis"
+    ],
+    "category": "UK Politics",
+    "priority": 10
+  },
+  {
+    "headline": "Trump Cites Multiple Justifications for Cuban Airstrikes, Including Drones and Monroe Doctrine",
+    "summary": "Trump administration officials offered varying rationales for the military strikes on Cuba, ranging from an alleged drone threat to invocation of the Monroe Doctrine\u2014the 19th-century US foreign policy principle asserting American dominance over the Western Hemisphere. The lack of a unified public justification suggested internal disagreement or uncertainty about the strikes' underlying justification.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Associated Press World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNkdNYUV3SUViWEt2SjgzLTNfY29ScW00VGhlbUF5M2xKc1lCeUs5eDJJNDRKMHI2c091YU9LblpiQ1drZEh4UG1UUktUakI0V2dxcWxDa1NRbUxlRnZCT3ZTQm9ncFhCcEJXX055aTlWd0FwTkw5N2thMlFhOWxPVEFkM0hRODQxN0IyRWhFTjE1TFdPbEhZdlVEaw?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 9
+  },
+  {
+    "headline": "Trump Briefed on Israeli Intelligence About Cuba Drone Threat, Sources Say",
+    "summary": "According to Reuters' exclusive report, Trump received briefings from Israeli intelligence asserting a threat from Cuban drones before authorizing the military strikes. This detail emerged as part of ongoing scrutiny over what intelligence actually prompted the action.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Reuters World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 10
+  },
+  {
+    "headline": "Iran Escalates Support for Iraqi Militia Amid Government Crackdown",
+    "summary": "Iran has increased military aid and financial support to Iranian-allied militia groups in Iraq as the Iraqi government moves to pressure and disarm them. Tehran characterized the tensions as \"misunderstandings\" with Baghdad, even as Iraq accelerates efforts to bring the armed groups under state control or disband them.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Reuters World",
+      "Reuters World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUnNtbmRHalZ5RlpoUmNjNlp0VHBBTWVwelJmT2hQcklNTjBvSlhkMF9qdnhKQkRjTkhEVGVhZ2RCY0Y3SkN0VXNfUDNkU1habjZuZ2U3X1dWMngzTHoyVm9ZMzFENjlYdDVfMnlOMWNEQWxUR0xobVZRaXc1d0QzTXpvQUowUjNyMkN5RFpQLUZ1VlNONVFOTTRqVi1oUEhKdWNNd0l0SWZQMDBLeTRQdDhQUnktclBHWFU4dXlR?oc=5",
+      "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZlNCcEJfSVY5N2Z1UHlZckdGTjJRdF9UNGFxRWxzRl9nQ2ZCbXAyNmFCbnRyN19OYlY3TEhwWnZtMGtuMWwtVVdmNW1fR0NKZjRaQTRxMkFvaVY1VGhLV19mZXoxczN1eVFrWmJuOURBcnRxYmhFTU5uNUpQTVZlUGdlbFdZRV9zal91WFlhNHpVTWRnb0cyMHlxSlBJUV9Ec3FQYnpDMU1aLUQwZGViWmFkaDFXbWhtWW5Pd0hIRkJaTG83WGJIS2xxUmx3QQ?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 10
+  },
+  {
+    "headline": "Top AI Leaders to Testify Before Congress in February Amid Growing Security Concerns",
+    "summary": "Leaders of major AI companies, including Elon Musk and Sam Altman, are scheduled to testify before Congress in February as Democratic lawmakers push for regulatory oversight of artificial intelligence. The hearings reflect intensifying concerns about AI security and the need for government regulation of the rapidly evolving technology sector.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Reuters World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 10
+  },
+  {
+    "headline": "Top AI Company Leaders to Face Congressional Testimony in February",
+    "summary": "Major artificial intelligence company leaders are set to testify before Congress in February as security concerns about AI mount. The move reflects Democratic efforts to establish regulatory frameworks for a technology sector expanding rapidly amid both innovation and risk.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Associated Press World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPak94RURJMWtpakc2VlVJZS1aMWpXSjVxb0ZGWWVjaXEzWUtkN2RsUjkweC1sbVJpWC1VVXI3bzJ6OVZpeG02SWxyaTZpMFg2LU8ySFFNN0t2Tm9qRl9IdHdobDVGdHpYYmdaUzNmQVZNQWlMRmJrTk53ZVNFVEhELWxIQjlVbkt4VjMySXk1SEhDQkZkTjVqM3JOY1NjcXFkcS02UmxycUxnekpJbUpPbWt6TnlmTjhJN3FV?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 9
+  },
+  {
+    "headline": "Trump Revives Monroe Doctrine as Rationale for Cuba Intervention",
+    "summary": "Trump administration officials invoked the Monroe Doctrine\u2014a foundational principle of US foreign policy asserting American dominance over the Western Hemisphere established in 1823\u2014to justify the military strikes against Cuba. The invocation suggested the administration was framing the intervention within a historical US strategic doctrine rather than a novel rationale.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Reuters World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMingFBVV95cUxNcDhMYXdvV3ZRVzFwUHZuZ3h2ZF93TzNPUkRCMWFSSFNtRUR0N1ZOUExfeHI4em1iNmxYNnh0Vy1GclBoZVA3cWI4RkxSWWpCSzFFMHF0UnF0Y0pkU1NUUFBMazdnTTRXUDJhaEJjQVQyYnlnYXZpd0UwcmdURDV2OFd2ZHB6bGY3bWhULWhCMDczRmlZTXpEaUlGX3FGdw?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 10
+  },
+  {
+    "headline": "US and Cuban Diplomats Exchange Sharp Words at UN Over Airstrikes",
+    "summary": "US and Cuban diplomats clashed at the United Nations Security Council over the recent airstrikes, with each side advancing competing versions of the military action's justification and legality. The confrontation reflected broader international division over Trump's military intervention.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Associated Press World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUNTQ19BSTlhamJIMTZqVnQtZkR4eTNRUFNLSlpjcWFvS1FRS0JxSGJlQlRvRS1JaFk5eVc5TWRBeWxzNVBkZWNmV2MyUFB3dE9TS3YxLWFHZEhydHdNM1o4VzVnV3VlNjF0bDNjTVcxUkIyWXBtNl84VmhldjEtWFpmeW8ydDdRRHRpVmwzc0kzMzdqRUpqd1F3bmRDZnhM?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 9
+  },
+  {
+    "headline": "Nordic nuclear deterrent shifts from taboo to mainstream debate",
+    "summary": "A year after Johannes Kibsgaard and David Carlqvist published op-eds in March 2025 advocating for a shared Nordic nuclear capability integrated into NATO, the debate has gained traction across Scandinavia, though with varying momentum and emphasis by country. Sweden has advanced furthest, moving beyond emotional opposition to technical and strategic discussion\u2014a shift enabled partly by Sweden's pre-1972 nuclear weapons history. Norwegian debate remains largely emotional, while Denmark's engagement accelerated during the Greenland sovereignty controversy. Finland, despite its long preparation for potential nuclear conflict with Russia alone, has surprisingly emerged as the latest momentum driver, partly forced by NATO integration requirements that necessitated revising domestic nuclear legislation; roughly one-third of Finns now support the concept.",
+    "bias_label": "Expert commentary from policy/defense publication",
+    "headline_only": false,
+    "sources": [
+      "War on the Rocks"
+    ],
+    "links": [
+      "https://warontherocks.com/from-taboo-to-talking-point-the-nordic-nuclear-debate/"
+    ],
+    "category": "Global Politics",
+    "priority": 9
+  },
+  {
+    "headline": "Russia, Ukraine to exchange 1,400 prisoners of war on December 30-31",
+    "summary": "Russia and Ukraine are conducting a prisoner exchange involving approximately 1,400 personnel from both sides scheduled for December 30-31.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Reuters World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdnUzYkRneHduRm40RmFmbUNFazBqSjJUUUI5LVVBLUxqbEZNU0E2eU1tZHNlSmNmR2VZY2J0TU1KWTZTYkpFeFAxSDF6bU1OSmdoUmxHU3RDM2lYSVdtQzNOWndEai1vWU5ySXZjVjBNU3hfVHZUV042RWR6SVBDWDhDa0RONDVZa0U2T0VxdkVyT1FjR01uY291WkhHT0pfcGtndnRCUFZvdw?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 10
+  },
+  {
+    "headline": "AI investment boom softens UK economic slowdown despite Iran war energy shock",
+    "summary": "Despite forecasts of economic weakness following the US-Israeli war on Iran\u2014which triggered the largest energy price shock in modern times\u2014Britain's economy proved more resilient in 2026 than expected. An AI-driven investment surge and sustained consumer spending cushioned the impact of elevated energy costs, though growth is projected to slow in 2027.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "The Guardian Politics"
+    ],
+    "links": [
+      "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war"
+    ],
+    "category": "UK Politics",
+    "priority": 8
+  },
+  {
+    "headline": "Nottingham council bankruptcy that wasn't: residents angry over incorrect financial projections",
+    "summary": "Three years after Nottingham's Labour-run council declared itself effectively bankrupt with a \"section 114\" notice in November 2023\u2014triggering widespread service cuts and job losses\u2014it has emerged that the financial projections underpinning that crisis decision were wrong. Residents and former employees like library worker Des Conway, who organised the Save Our Services campaign, are now expressing fury that cuts presented as unavoidable may have been unnecessary, and that \"those jobs and services are never coming back.\"",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "The Guardian Politics"
+    ],
+    "links": [
+      "https://www.theguardian.com/uk-news/2026/dec/29/nottingham-council-city-bankruptcy-cuts"
+    ],
+    "category": "UK Politics",
+    "priority": 8
+  },
+  {
+    "headline": "John Redwood argues Burnham's 10-year economic plan risks repeating communist-era failures",
+    "summary": "Conservative commentator John Redwood criticises plans for a 10-year economic programme, arguing that history shows five-year plans\u2014a model associated with communist states\u2014have consistently underperformed compared to Western economies built on private capital, entrepreneurship, and competitive markets.",
+    "bias_label": "Conservative partisan perspective; editorial column",
+    "headline_only": true,
+    "sources": [
+      "ConservativeHome"
+    ],
+    "links": [
+      "https://conservativehome.com/2026/12/30/john-redwood-burnhams-10-year-plan-needs-an-urgent-rethink/"
+    ],
+    "category": "UK Politics",
+    "priority": 8
+  },
+  {
+    "headline": "Putin tells Cuban president US strike on Cuba is 'illegal', signals solidarity",
+    "summary": "Russian President Putin telephoned Cuba's president to express solidarity and characterise an unspecified US action against Cuba as illegal.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Reuters World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMivgFBVV95cUxOei1VT1dENm93MkJfZUdqN3dQeGdMQ09sSW4wMzBpNmo1VWNuSGFhRWtycVFXTnpqYVhQNXhZSTh6TDF2aVpKVUtNaF8xYzZfWmZDM2xzNmwwMUNEZC14TmQ5aW1SalRhYk9YbDBuSDludWJXb18zRWxacHZWbVNfRmw2TEtiR1ktREFWd0JBWU1HM0JVRUFWb0VPR1N3UUJDbnFBa0xwaFdUeVgwT1RzUG9CYXE1QzMyUTd1d2xn?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 10
+  },
+  {
+    "headline": "North Korea condemns US over Cuba, links nuclear expansion to national security",
+    "summary": "North Korean leader condemned the US regarding its action against Cuba, stating that expansion of North Korea's nuclear weapons arsenal is necessary to protect the country.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Associated Press World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdzdZOEZRZktMNWpKaVpsWFVHSDRuSG9hejhDa1N6QkhjT1ZGM2oxei1hMTBJRU9Id3V6TldoSEZFU0ZUbU10MHVSeGVmVW9xcVZVYnRvdkp0TWZWbXBkUG9nLXkyR2pUMk81RlBCaVd3b0hfMGxjb2lVQm9EUk9Idk9GZFNwSEQyMTFSMG9lbHRZVDVZZkE?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 9
+  },
+  {
+    "headline": "Taiwan rejects Trump's repeated characterisation of island as part of China",
+    "summary": "Taiwan has pushed back against President Trump's recurring statements suggesting the island is part of China, asserting its own position on its political status.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Associated Press World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQjIyd0hFV3FNLUtyUlVGMWwxbXpfdzh5a3RLeE1iOERJU1pWMmUtSS1XSjM3dVdmcmdqRGZSaU90R3NVTnFJc0F5Sm5JNDgtNl9tUmp6NGRqT3ZBOVFxbHQ4WG9TMnY1UV9senBnQkNudlJXLUJlc1FZVUtGdkhsekNxWEY3bm5EV014SUhmR0w1dE1tYUVLWkFRbzNVWnB4UnhkWXFtdEFWZw?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 9
+  },
+  {
+    "headline": "Russia and Ukraine exchange more POWs as Kyiv warns of imminent major missile strike before ceasefire",
+    "summary": "Russia and Ukraine announced another prisoner-of-war exchange as the two nations move toward ceasefire talks. Ukrainian officials warned of an impending major Russian missile strike expected before any cessation of hostilities takes effect, suggesting military operations continue at intensity even as diplomatic efforts advance.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Associated Press World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1FDRmQ1X3ljeS1GOE5faTVfNHNyTmpMSkRreHB0Z1pUcURGSnBEdjdpaE9QT3BxeHJJWUJpZHVWd2JQUl9IRDRkTmJlV25RT1R0OERzN1FRaWNQS3g2aWlOZ0tRUC1xamt5R01uc3ZVOFRaSmNyd2h2RjZYd1hJVVFmNDdhdUNnSDFMRTFNSW1IWXprZnN3cw?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 9
+  }
+]
