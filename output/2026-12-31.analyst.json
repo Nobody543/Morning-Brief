@@ -1,0 +1,284 @@
+[
+  {
+    "headline": "Nearly 6 million workers gain stronger unfair dismissal protections from Friday",
+    "summary": "The Employment Rights Act, which continues to be implemented, grants almost 6 million workers across Great Britain stronger protections against unfair dismissal from January 3rd, 2027. The change reduces the qualifying period from two years to six months, representing one of the biggest overhauls of employment law in a generation. This means workers can now claim unfair dismissal after just six months of employment rather than the previous two-year threshold.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "The Guardian Politics"
+    ],
+    "links": [
+      "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday"
+    ],
+    "category": "UK Politics",
+    "priority": 8
+  },
+  {
+    "headline": "Tory and Reform leaders face criticism for silence on Trump's Cuba airstrikes",
+    "summary": "Kemi Badenoch and Nigel Farage have been criticised for not publicly commenting on Donald Trump's Christmas military strikes against Cuba. Prime Minister Andy Burnham broke the silence on Tuesday, saying the UK could not support the strikes on military sites in Havana and had seen no evidence to justify them, though he stopped short of formally stating they violated international law. Labour and other critics argue that silence from the opposition leaders on the incident amounts to being \"remarkably relaxed\" about a violation of national sovereignty.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "The Guardian Politics"
+    ],
+    "links": [
+      "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba"
+    ],
+    "category": "UK Politics",
+    "priority": 8
+  },
+  {
+    "headline": "Burnham criticised for failing to set housebuilding target in 10-year plan",
+    "summary": "Stuart Ingham, former policy chief under Keir Starmer, has accused the government of \"downgrading its aspirations\" on housebuilding after PM Andy Burnham's 10-year plan omitted any target for new homes. The government had inherited Starmer's pledge to build 1.5 million homes over the parliamentary term, but Burnham's plan contains no housing target at all, prompting concern from figures within the previous administration that this commitment may be abandoned.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "The Guardian Politics"
+    ],
+    "links": [
+      "https://www.theguardian.com/society/2026/dec/30/andy-burnham-housebuilding-pledge-stuart-ingham"
+    ],
+    "category": "UK Politics",
+    "priority": 8
+  },
+  {
+    "headline": "Why meeting the 1.5m homes target matters for growth and living costs",
+    "summary": "Stuart Ingham, writing as a former No. 10 policy director under Keir Starmer, argues that Burnham's 10-year plan neglects the 1.5 million homes target that could drive growth and reduce the cost of living. Building a home now costs \u00a376,000 more than in 2020. Ingham contends that meeting the five-year housebuilding target would reduce rents by \u00a3250 monthly in areas like Lambeth and over \u00a340 in Manchester and Birmingham, while adding around \u00a39.6 billion to the economy by 2030\u201331. He urges the government to work with developers, revive social housing, and remove regulatory obstacles rather than downgrade its ambitions.",
+    "bias_label": "centre-left opinion piece by Labour policy insider",
+    "headline_only": true,
+    "sources": [
+      "The Guardian Politics"
+    ],
+    "links": [
+      "https://www.theguardian.com/commentisfree/2026/dec/30/labour-homes-target-building-developers-social-housing-regulations"
+    ],
+    "category": "UK Politics",
+    "priority": 8
+  },
+  {
+    "headline": "UK-funded French task force deployed against small boat crossings in remote areas",
+    "summary": "The UK has funded a new French task force designed to intercept small boats in remote areas, addressing concerns that smuggling gangs will simply relocate their operations to harder-to-reach locations as authorities tighten enforcement at traditional crossing points.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "BBC Politics",
+      "Reuters World"
+    ],
+    "links": [
+      "https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss",
+      "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM1VoRVRwMmNGX0U4ZVhSTy1YelUzcUN0ajN6WndZemNvWEdLQzdlU1g5anlMOEVmSjItRDRlTDVXTzZ0dHhnR1A0OFAxWDRjaVJqRGdmelQwWnI0RFJ3eUFNR0RFdm8zQWt5VzlOQm1fX3hTSVBIeU4zbGYxb3cyMzE3Qm5XNVFkWjRySFJoTU1iLTR3MmwtS1JDUHUzQWNVRk9RT2lLVUw3Yy16NV9kcmhYbENKZ1lD?oc=5"
+    ],
+    "category": "UK Politics",
+    "priority": 10
+  },
+  {
+    "headline": "Turkey removes Russian S-400 air defence systems from the country",
+    "summary": "Turkey has announced that its Russian-made S-400 air defence systems have left the country. The S-400 is an advanced surface-to-air missile system that Turkey has used despite NATO membership and US objections over interoperability concerns.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Reuters World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 10
+  },
+  {
+    "headline": "China joins international condemnation of Trump's Cuba airstrikes as Trump vows 'free Cuba'",
+    "summary": "China has joined global condemnation of Trump's military strikes against Cuba, as the US president vows to pursue a \"free Cuba\" policy. The remark signals continued confrontation between the US and Cuba, with international opposition to the military action.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Reuters World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHJfTTlVbzFzRXJhN1dWVm1UVGd3enN4MVpFWlE0SUVjTmZCQTFfMDhfWlktUW9wT3R5MjNFTVRldVc5LXVfQnV5NVlZTjljRTE3b1Q1QXo3QkhBTXlNeWZCSkZGSEg4WTY2SWNrX3gwTFVkQ3I1aHBobWxsNmdpXzhFa2ZkcksydmkycHJ1RENWbkhkRldnS0JySHotT3JNcTFIbExPT09pVnktSktGZ0NSWG84Vmd3ZmJBa3FtNC0?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 10
+  },
+  {
+    "headline": "Microsoft AI chief warns of major rogue AI incident and predicts medical breakthroughs in 2027",
+    "summary": "Microsoft's AI chief has predicted that 2027 will see both a major incident involving rogue or uncontrolled artificial intelligence and significant medical breakthroughs enabled by AI technology, signalling expectations of both risks and opportunities from rapidly advancing AI systems.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Reuters World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMzVEX3hHTWwwSktBdkpTQy1lU2tZWHRVNXZGVUN3dE9hRmxQRmRzcjFoLTVWUWR0TUsyY1NrRkxOWkE5S3k2aEpZdWNwLS1SUk42d1AtQ0JLYzgwMGRtRVo1X0JPRXB6Z1Q1QzNlSkpJVjhORWh2cUVidzlER1ZXOTE1NVFMZF8yMk5KTml2ODB2Y09VN3lnSkhwbjRiazgzVk1FcDBLbTV5NW56M001NC1mVGk4THc5anhvN2o0OFJxREQ5cTRDcHdCcw?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 10
+  },
+  {
+    "headline": "Trump signs legislation to extend ban on Chinese cars through 2042",
+    "summary": "President Trump has signed legislation extending a ban on Chinese cars through at least 2042. The move reflects ongoing US efforts to restrict Chinese access to the American automotive market amid broader trade tensions and industrial policy concerns about China's auto sector.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Reuters World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGhweTVpTDFOaDlWeDkzLUdjODRUWmhEN0I2M2p0Z0NQMTVHa3M3ellEc05fUGtZR25ULTgtR1ZJX2szT2VkU0tNZktpdG5DWnRMOE1JSjlKVGRTOVpOWEtCWHZPSzAzUGlTVTBqbXIwSUFjTmtOQTNSS3lxdHc5TkRpZTU5YlA2Mzk5UHVtTWFGREQzM0FHQUc0Y2haX1N4ZVg5YW4xQQ?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 10
+  },
+  {
+    "headline": "UN experts condemn US military strikes on Cuba",
+    "summary": "United Nations experts have condemned military strikes carried out by the US against Cuba. The statement reflects international concern over the unilateral military action and its implications for regional stability and international law.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Reuters World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMimgFBVV95cUxPanluZFhKcFF1WU5QRXQtNWJWV2lKeXVsRlhLcTZFQXVfUm1lUEhmdkZpZ2NERmFfalMzYTgwWEExTndKWW1mY2RIQ2tTRXVUR2E2cHlyXy1xOFBUWTRwS0czeEZyaElOZVhHWVRpc005algySHV4VkFNdmkwenNRWFcyX1dfTVhaTWhKUDBTYTd4dXVvVkR4YnhB?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 10
+  },
+  {
+    "headline": "Israel to advance settlement expansion in occupied West Bank",
+    "summary": "Israel is moving forward with plans to expand settlements in the occupied West Bank, continuing its territorial development policy in disputed territory. The expansion has long been a source of international controversy and Palestinian opposition.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Reuters World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMisAFBVV95cUxObE1uV0pQX3JkWERfUC1FQ3l6RXQwTk9WOGZXM2U3OXNtdEdjMkdoLVZ2cXo0Y1ZCMWxQcUw2LXdPb1BUYVh1XzlYREJWa0xsOWtYckxhV0dWWVBYOVNGam9SNXVnV2w3OEk3U0U1ekJZeDFCOEo2Q1h1YW5jV2ZYbVdyUERNMTRSemNpM2VQY29GNjZZdjFSRWRaOXlkaWUxM0RpMDhiM2lqQVN3OEJKbA?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 10
+  },
+  {
+    "headline": "Hacker steals Gemini 4 AI code in Christmas intrusion at Google",
+    "summary": "A hacker breached Google's systems during the Christmas period and stole code related to Gemini 4, the company's advanced AI model. The intrusion represents a significant security incident affecting one of the world's largest technology firms.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Associated Press World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 9
+  },
+  {
+    "headline": "Pentagon reports China has advanced its military capabilities amid Taiwan concerns",
+    "summary": "The US Pentagon has stated that China has advanced its military capabilities, raising concerns about regional security and the potential threat to Taiwan. The assessment reflects ongoing US monitoring of Chinese military development in the Indo-Pacific region.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Associated Press World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2thcmVLNmwtZTRPTTFzWFhEYlc3OWpNdjZSMVUweC1oYUJNM3FlaW83UmsyWWVjOXk4YzNlODhNTzVNdUZBSFdEUnozbFgwcTVXX3dPWW4xdmdlOTNtRUh2NU8zVWk3M1ExUThWcjdlS1BKdHpzcHIyRzhiT3FmUDJHeS1YNl83a1JYMmNMbXJWSF9aejJTYTBzcC0yYk9iTHBfaE9fQ2ZXS2M?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 9
+  },
+  {
+    "headline": "Cuba detains dissenters after US strikes, fueling crackdown fears",
+    "summary": "Following US military strikes, Cuban authorities have begun detaining and harassing dissidents, raising concerns about a wider government crackdown on opposition voices. The actions suggest potential escalation of repression within Cuba in response to the military action.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Associated Press World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMivAFBVV95cUxPckk0MFZMODNDNlZwREZFMm5TSVhVVE5RNnR6UG9fRTE4VTJXN3ZUTDc2VlRRU3pGUHVrLWRFMWw3Qlp4Q0QzcXZQQTNPRHRkRkRkZkNZMWtnaEVBeEZOa1k0QXBIUS1EbUMySmYxYm9JT2ZiZW5QWTQyakFVTXQyNDdrZ0N5eDlOX2dtSzIyak5XQXlOa0k0RFhiZlEwUmNlUmExeUwxa3N5d1RLcjFxcmNFNURPS1VVYzQ5dQ?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 9
+  },
+  {
+    "headline": "Trump formally notifies Congress of Cuba strikes, characterizes action as 'limited and measured'",
+    "summary": "President Trump has formally notified Congress of military strikes against Cuba, describing the operation as \"limited, measured, and planned.\" The formal notification fulfills a constitutional requirement to inform lawmakers of military action, though the characterization reflects the administration's framing of the strikes as proportionate and deliberate.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Associated Press World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMijwFBVV95cUxNelNmUGZnNV9DQjlPWDZjTEJaWF9uRlNIcHVMckV4bWdBWnBfNDE1a2Jxa21WYVg5bTItYkZoZUhjLWNHODRPTnhfUkVMLUNoOUk3LWozaFVuTnU5ZEZtb0Vvd20xTUJXV1dOalBWdVJBM2xkMjlkOGxpMHk5M0ZqbktiYlAyWXBYX01adlVnUQ?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 9
+  },
+  {
+    "headline": "Trump faces different challenge in Cuba than Venezuela, analysts suggest",
+    "summary": "Analysis indicates that Trump's approach to Cuba faces different obstacles than his dealings with Venezuela, where he previously found more cooperative leadership. The piece suggests that Cuban leadership may be less amenable to US influence compared to the Venezuelan government.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Associated Press World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVzEwbDZnUjlhN21GaTVGdW85U2FlY1poNjNsQUJHa1ZJYmRsLUl2LUlpSXdkTF9CNWJCdV84aHI5VEVJZERoYmdRR1YwZlJEUEhmRnYteEs5UXhTd19qc2szenlpWC01dlFydHMtSlpiMEVzT1FUbV9BY281TXNYRUFhbmxDSGlLZTBrUzJVN0RSX3lUV2Y2TnAwVkIyWU9vUmk0aXZhOA?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 9
+  },
+  {
+    "headline": "Palestine Action ban spawns successor protest groups claiming similar impact",
+    "summary": "After Palestine Action became the first direct action group proscribed under the UK Terrorism Act in July 2025, successor organizations including Silence Elbit Drones and People Against Genocide have emerged using comparable tactics. The groups claim they are achieving similar results to Palestine Action, citing the recent sale of UAV Engines by Israeli arms manufacturer Elbit Systems UK\u2014a facility that had been repeatedly targeted by Palestine Action\u2014as evidence of their effectiveness. The outlet frames this as activists adapting their organizing methods to continue activism despite legal restrictions.",
+    "bias_label": "left-leaning editorial perspective",
+    "headline_only": true,
+    "sources": [
+      "The Guardian Politics"
+    ],
+    "links": [
+      "https://www.theguardian.com/world/2026/dec/30/palestine-action-ban-spawns-new-protest-groups"
+    ],
+    "category": "UK Politics",
+    "priority": 8
+  },
+  {
+    "headline": "Nostalgia-themed social media networks used to funnel UK users toward far-right disinformation",
+    "summary": "Researchers have identified networks of seemingly apolitical social media accounts posting nostalgic AI-generated content about mid-century Britain\u2014such as accounts like \"Yesterday UK\" based in California with thousands of followers\u2014that systematically distribute content designed to channel users toward rightwing and ethno-nationalist political narratives. The apparently innocuous posts about 1960s British life serve as entry points that feed algorithmic amplification toward more overtly political messaging, allowing disinformation networks to exploit users' engagement with heritage content to shape their exposure to ideologically charged material.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "The Guardian Politics"
+    ],
+    "links": [
+      "https://www.theguardian.com/media/2026/dec/30/nostalgia-networks-hook-uk-social-media-users-disinformation-conspiracy-theories"
+    ],
+    "category": "UK Politics",
+    "priority": 8
+  },
+  {
+    "headline": "Public's bleak 2026 predictions proved mostly accurate; tolerance for hardship waning",
+    "summary": "A More in Common poll from December 2025 asked the British public to forecast 14 issues for 2026; respondents proved nearly correct across the board, with the pessimistic prediction proving right in almost every case\u2014including widespread violent riots and protests (which occurred in both 2024 and 2025 and continued into 2026). The column notes that underlying conditions driving this pessimism\u2014media panic about small boats, resurgent far-right organizing via platforms like Telegram, and political amplification of these concerns\u2014remained unchanged. The author argues the public's accurate gloom reflects real structural factors and signals that tolerance for continued hardship may be fraying heading into 2027.",
+    "bias_label": "left-leaning commentary",
+    "headline_only": true,
+    "sources": [
+      "The Guardian Politics"
+    ],
+    "links": [
+      "https://www.theguardian.com/commentisfree/2026/dec/30/british-public-predictions-2026-bleakly-predictable"
+    ],
+    "category": "UK Politics",
+    "priority": 8
+  },
+  {
+    "headline": "Kemi Badenoch frames Conservative challenge as facing 'new opponent' under new party leadership",
+    "summary": "Conservative Party leader Kemi Badenoch told ConservativeHome she is building a \"new generation, new team, new party\" to face a \"new opponent\"\u2014language reframing the party's electoral challenge in terms of renewed leadership rather than direct competition with Starmer's government. The interview covers party conference plans, her response to criticism from both Conservative and Reform readers, and criticism of Suella Braverman for promoting a book attacking the Conservative Party she previously served in and which Badenoch now leads.",
+    "bias_label": "Conservative-aligned editorial platform",
+    "headline_only": true,
+    "sources": [
+      "ConservativeHome"
+    ],
+    "links": [
+      "https://conservativehome.com/2026/12/30/kemi-badenoch-tells-conhome-its-a-new-team-to-face-a-new-opponent-were-ready-youll-see-it-at-conference-but-prepare-for-hard-work/"
+    ],
+    "category": "UK Politics",
+    "priority": 8
+  }
+]
