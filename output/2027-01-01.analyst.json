@@ -1,0 +1,198 @@
+[
+  {
+    "headline": "Parliamentary committee warns of risks to growth and environment from AI datacentre rollout",
+    "summary": "The chair of a new cross-party parliamentary committee scrutinising the government's policy on hyperscale datacentres has warned that the UK's economic growth and environmental targets could be jeopardised if ministers mishandle the rollout. MP Toby Perkins urged the government to implement careful safeguards before allowing large datacentres to be built, as part of ministers' plans to increase AI capacity.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "The Guardian Politics"
+    ],
+    "links": [
+      "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins"
+    ],
+    "category": "UK Politics",
+    "priority": 8
+  },
+  {
+    "headline": "Reform UK proposes selling Channel 4 to fund stripped-back BBC while scrapping licence fee",
+    "summary": "Nigel Farage's Reform UK party is proposing to abolish the BBC licence fee\u2014which currently charges every household \u00a3150 annually\u2014and fund a reduced version of the broadcaster partly through selling Channel 4. The policy positions the future of the BBC as central to Reform's 2027 election pitch.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "BBC Politics"
+    ],
+    "links": [
+      "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss"
+    ],
+    "category": "UK Politics",
+    "priority": 10
+  },
+  {
+    "headline": "UK becomes second nation globally to implement generational ban on tobacco sales",
+    "summary": "From 1 January 2009 onwards, the UK has permanently banned the sale or supply of cigarettes, other tobacco products, herbal smoking products, and cigarette papers to anyone born after 2008. The law, approved by parliament in April 2026, aims to create the UK's first \"smoke-free generation\" and represents a landmark public health milestone, with only one other country globally having implemented such a generational ban.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "The Guardian Politics"
+    ],
+    "links": [
+      "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008"
+    ],
+    "category": "UK Politics",
+    "priority": 8
+  },
+  {
+    "headline": "Former Metropolitan police assistant commissioner accuses home secretary of undermining institutional racism work",
+    "summary": "Neil Basu, a former assistant commissioner of the Metropolitan police and the force's most senior minority ethnic officer, has accused Home Secretary Shabana Mahmood of putting police officers' lives at risk by lending credibility to \"two-tier policing\" claims. Basu says the government under Andy Burnham has sacrificed Labour's commitment to tackling institutional racism, leaving police chiefs with \"a blank cheque to do nothing\" about discrimination. The remarks reflect significant tension within Labour over how the government is responding to allegations of bias in policing.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "The Guardian Politics"
+    ],
+    "links": [
+      "https://www.theguardian.com/uk-news/2026/dec/31/mahmood-putting-officers-lives-at-risk-by-lending-credibility-to-two-tier-policing-claims"
+    ],
+    "category": "UK Politics",
+    "priority": 8
+  },
+  {
+    "headline": "Thinktank warns regional investment gap threatens Burnham's 'growth in every postcode' aim",
+    "summary": "Research from the Demos thinktank has found that British public financial institutions are severely concentrating investment in London at the expense of the rest of the country, creating a major obstacle to Prime Minister Andy Burnham's stated goal of achieving growth in every postcode. The British Business Bank and National Wealth Fund collectively invest four times as much per person into the capital as into the West Midlands\u2014a regional gap significantly wider than comparable disparities in Germany or France\u2014suggesting Burnham's ambition cannot be met without deliberate rebalancing of funding priorities.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "The Guardian Politics"
+    ],
+    "links": [
+      "https://www.theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report"
+    ],
+    "category": "UK Politics",
+    "priority": 8
+  },
+  {
+    "headline": "Trump administration's Cuba strikes create uncertainty with no clear strategic endgame",
+    "summary": "The Trump administration has launched strikes against Cuba, opening what the report describes as \"a new chapter with no clear endgame.\" The reporting indicates ambiguity about the administration's broader strategic objectives or the likely course of escalation.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Reuters World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT2YwT0RGRW5zc3l0QjF5c1JSazhYQlN0WTFpUXBoMzlId09lUnM0cndNaUZMay04YXJtZkdLa2JrZko0NjVtaHJGWUxockxjd25YcFZmd1phUkREU0tvZU9mYlNFVzM5eXBiM0JFU0J0UHBrOXRTelVKOEpFVElBTEdTNWo3NVpjMmZWY0d5X0pZaVV4WTlpMklRZHB4UkZTRTRMUU9B?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 10
+  },
+  {
+    "headline": "Reform UK defends BBC paywall proposal amid questions over public trust claim",
+    "summary": "Reform UK has been challenged over its proposal to place BBC services including Radio 4 behind a paywall as part of scrapping the licence fee. Zia Yusuf, the party's home affairs spokesperson, faced questioning about his claim that the BBC is suffering from a lack of public trust when announcing the revamped policy, which would replace the current funding model with a subscription-based system.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "The Guardian Politics"
+    ],
+    "links": [
+      "https://www.theguardian.com/politics/2026/dec/31/reform-uk-challenged-over-bbc-paywall-plans-zia-yusuf"
+    ],
+    "category": "UK Politics",
+    "priority": 8
+  },
+  {
+    "headline": "US significantly raises tariffs on Canadian automobiles amid escalating trade tensions",
+    "summary": "The Trump administration has increased tariffs on Canadian automobiles, intensifying the trade war between the two countries. The move marks another escalation in bilateral trade tensions.",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Reuters World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 10
+  },
+  {
+    "headline": "South Korea records best export year in 53 years on AI-driven semiconductor boom",
+    "summary": "South Korea's exports reached $1.19 trillion in 2026, a 68.2% increase and the strongest performance since 1973, buoyed by record-breaking chip shipments driven by global AI infrastructure investment. December exports alone surged 103.3% year-on-year to $141.3 billion\u2014a monthly record\u2014with semiconductor exports jumping 258.5% to $74.45 billion as companies worldwide built out data centre capacity for AI. The country will likely rank as the world's fourth-largest exporter in 2026 after China, the US, and Germany, while notching an unprecedented $404.8 billion trade surplus, more than four times the previous record of $95.2 billion in 2017. Shipments to the US grew 163% and to China 147%, reflecting both restocking and the voracious global appetite for advanced chips.",
+    "bias_label": "",
+    "headline_only": false,
+    "sources": [
+      "Reuters World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSVlPWTNKT055VEF0NklOUC1XU2k1NWw5SXBpaExmazZMM3FfazJOWUZHYVpaVzNpOFlmLWpGc2VvMVJnNDhLY29fa29EWF9IYVhIbE1hWWVGeW00RVJYQVBsMjdtZ2pZdF9vRzh5UVNhWWNRVXRMSHVHczR1Rk50cG5ZazZ1VlloamEtMDRicnR2RVpOQXVkem1tSWd5QlNYQWNicmZUYzRldzhIWnlxWEdpUTRNaXozekE0TA?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 10
+  },
+  {
+    "headline": "Trump issues memo directing federal probes under Cold War-era Communist Control Act",
+    "summary": "President Trump issued a memorandum on December 31 directing federal agencies to investigate and prosecute individuals and organisations \"involved with the Communist Cuban Regime\" under the 1954 Communist Control Act, which outlawed the Communist Party and criminalises conspiracies to overthrow the US government. The memo, addressed to the Justice Department, State Department, intelligence agencies, and the CIA, does not name specific targets and instructed the Attorney General to \"prioritize the enforcement\" of the act. Free speech advocates immediately condemned the move as a threat to First Amendment rights, with groups like FIRE pledging to \"fight the Trump administration every step of the way\" if authorities \"dust off this McCarthy-era restriction on any political movement.\" The White House dismissed these concerns, asserting that \"conspiring with communist Cuba to subvert the United States isn't free speech\u2014it's against the law,\" framing the directive as a national security measure.",
+    "bias_label": "Pro-Trump framing in White House statement; significant free speech concern raised by civil liberties advocates",
+    "headline_only": false,
+    "sources": [
+      "Reuters World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 10
+  },
+  {
+    "headline": "Trump's military strikes on Cuba threaten China's economic and intelligence footprint on the island",
+    "summary": "China's substantial commercial and strategic interests in Cuba face new jeopardy following Trump's military strike on Cuban military facilities on December 28, with Pentagon reports alleging Chinese intelligence-gathering sites are expanding near Havana. Chinese companies have invested heavily in Cuba's power sector\u2014including solar installations providing 35 MW and 85 MW projects, paid via long-term financing (typically 20% upfront, remainder in instalments)\u2014to support an island economy crippled by US sanctions. China is also alleged to operate intelligence facilities on Cuban soil for monitoring US military and commercial activity in the Caribbean, though Beijing and Havana deny these claims. Trump's stated intention to \"drive communism out of our hemisphere\" and warning that Monday's strike \"was only the beginning\" suggest further military action, which could disrupt payment schedules already strained by Cuba's economic crisis and complicate China's delicate diplomatic and trade position with the Trump administration. Chinese companies are already experiencing defaults on outstanding debts owed by Havana.",
+    "bias_label": "",
+    "headline_only": false,
+    "sources": [
+      "Reuters World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdjlFdWVRTVlieEZvZXZ2bEwxUm55ZVN6S2lJZ0MwR0VXWXA3b2pVMmhKNHl2VnZLMW1DMk1YWWVhWElpV1BxbDcxckU5dTZTdkRuVzVSYnQ1WklVakI5SGpDSUNWR3N3eEo2WFo2UGV5TEEwa1pkaUN6dFM0bHNiaXJ0Y0gxSDdjUVE5eUJmNDNBZk5sYkptaUczN2FTYzEyUW56WkZ3aW83MHdiWTBmeUctYw?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 10
+  },
+  {
+    "headline": "Oil prices surge 7% as Trump considers resuming military strikes against Iran",
+    "summary": "Oil surged 7% as markets responded to reports that Trump is weighing renewed military action against Iran. (Headline-only summary; limited detail available in snippet.)",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Reuters World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 10
+  },
+  {
+    "headline": "China vows countermeasures in response to US law banning Chinese vehicles",
+    "summary": "China announced it will take countermeasures against a US law banning Chinese cars from American markets, signalling a fresh escalation in trade friction between Washington and Beijing. (Headline-only summary; limited detail available in snippet.)",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Reuters World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 10
+  },
+  {
+    "headline": "Three Trump-backed projects win approval as allies accelerate policy reshaping",
+    "summary": "Three Trump-backed projects won approval from a policy panel as Trump allies move quickly to reshape Washington's approach to key initiatives. (Headline-only summary; limited detail available in snippet.)",
+    "bias_label": "",
+    "headline_only": true,
+    "sources": [
+      "Reuters World"
+    ],
+    "links": [
+      "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcFFqM0RSVkJtN1lzaE96UE91QVBwd1BScWUyRE9XR09NNkhsUlpnZElzWmFBa3NwcHpUUzMzd0hUZDRiSmx6RHVidEkzMXpqSmk0NVVTQkdHUHp6empVeTVFeHZnTi1UX3BST1FtTnpxaV9aR05uSEZ2VGFFWVpjSmNEU3dXRldqUHk3R2dJNlJuUkE1MzRIUkI4R0lWNUV4LXc?oc=5"
+    ],
+    "category": "Global Politics",
+    "priority": 10
+  }
+]
